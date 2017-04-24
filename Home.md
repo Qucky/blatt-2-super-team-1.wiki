@@ -1,0 +1,1 @@
+Suche in statischen Texten
